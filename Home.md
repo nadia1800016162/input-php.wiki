@@ -1,9 +1,9 @@
 Menampilkan Form PHP
-# codingan latihan 1.php untuk memunculkan hasil output
+# codingan latihan 1.php untuk memanggil hasil output
 ![latihan 1](https://user-images.githubusercontent.com/62322986/84594912-5fd38a00-ae7f-11ea-9de0-c6a5a6fd12bf.png)
 # kemudian codingan biodata.html untuk membuat form biodata 
 ![biodata](https://user-images.githubusercontent.com/62322986/84594918-65c96b00-ae7f-11ea-9ec1-136213dcaf26.png)
-# codingan latihan 2.php untuk memunculkan hasil output
+# codingan latihan 2.php untuk memanggil hasil output
 ![latihan 2](https://user-images.githubusercontent.com/62322986/84594924-6c57e280-ae7f-11ea-8bd1-11400c64f845.png)
 # kemudian codingan mhs.html untuk membuat form mahasiswa
 ![mhs](https://user-images.githubusercontent.com/62322986/84594928-711c9680-ae7f-11ea-96d3-0f336aaa9946.png)
